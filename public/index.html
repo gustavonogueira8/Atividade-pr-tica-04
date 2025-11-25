@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz dos Escudos</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Biblioteca Socket.IO -->
+    <script src="/socket.io/socket.io.js"></script>
+    <!-- Nosso código cliente -->
+    <script src="client.js" defer></script>
+</head>
+
+<body>
+    <h1>Quiz dos Escudos</h1>
+
+    <div id="game-container">
+        <div id="badge-container">
+            <img id="escudo" src="" alt="Escudo aparecerá aqui">
+        </div>
+
+        <div id="game-form">
+            <input type="text" id="team-input" placeholder="Digite o nome do time..." autocomplete="off">
+            <button id="submit-btn">Enviar</button>
+            <div id="feedback"></div>
+        </div>
+    </div>
+
+    <div id="ranking-container">
+        <h2>Ranking</h2>
+        <ul id="ranking-list"></ul>
+    </div>
+</body>
+
+</html>

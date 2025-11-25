@@ -1,0 +1,155 @@
+/* ======== Estilo Geral ======== */
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #0d0f17, #1a1d29);
+    color: #e5e5e5;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ======== Títulos ======== */
+h1 {
+    margin-top: 25px;
+    font-size: 2.8em;
+    letter-spacing: 2px;
+    color: #6cd1ff;
+    text-shadow: 0 0 8px rgba(108, 209, 255, 0.7);
+}
+
+h2 {
+    font-size: 1.6em;
+    color: #9bd1ff;
+    margin: 15px 0;
+    text-shadow: 0 0 5px rgba(155, 209, 255, 0.4);
+}
+
+/* ======== Container do Jogo ======== */
+#game-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+    padding: 20px;
+}
+
+/* ======== Escudo ======== */
+#badge-container {
+    margin: 20px 0;
+}
+
+#escudo {
+    max-width: 260px;
+    max-height: 260px;
+    border-radius: 20px;
+    border: 2px solid #4ae3ff;
+    box-shadow: 0 0 20px rgba(74, 227, 255, 0.5),
+                inset 0 0 10px rgba(74, 227, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px;
+}
+
+/* ======== Campo e Botão ======== */
+#game-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 350px;
+}
+
+#team-input {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #444b5c;
+    outline: none;
+    width: 100%;
+    font-size: 17px;
+    background: #262a39;
+    color: #fff;
+    text-align: center;
+    transition: 0.3s;
+}
+
+#team-input:focus {
+    border-color: #22c1ff;
+    box-shadow: 0 0 10px rgba(34, 193, 255, 0.5);
+}
+
+#submit-btn {
+    padding: 12px;
+    background: linear-gradient(135deg, #22c1ff, #3a7bd5);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(34, 193, 255, 0.6);
+}
+
+#submit-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(34, 193, 255, 0.9);
+}
+
+/* ======== Feedback ======== */
+#feedback {
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 30px;
+    margin-top: 10px;
+}
+
+#feedback.correct {
+    color: #4aff93;
+    text-shadow: 0 0 8px rgba(74, 255, 147, 0.6);
+}
+
+#feedback.incorrect {
+    color: #ff4f4f;
+    text-shadow: 0 0 8px rgba(255, 79, 79, 0.6);
+}
+
+/* ======== Ranking ======== */
+#ranking-container {
+    margin: 25px auto;
+    background: #11141d;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 380px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+#ranking-list {
+    list-style: none;
+    padding: 0;
+}
+
+#ranking-list li {
+    background: #1e2230;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 18px;
+    border-left: 4px solid #22c1ff;
+    transition: 0.3s;
+}
+
+#ranking-list li:hover {
+    transform: scale(1.02);
+    background: #252a3a;
+}
+
+#ranking-list li.current-player {
+    background: #16293c;
+    border-left: 4px solid #3affd0;
+    font-weight: bold;
+    color: #3affd0;
+    text-shadow: 0 0 8px rgba(58, 255, 208, 0.4);
+}
